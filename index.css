@@ -1,0 +1,61 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.continer{
+    width: 100%;
+    
+    background-position:center ;
+    background-size: cover;
+    height: 150vh;
+}
+.title{
+    padding: 20px;
+    height: 100px;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    font-weight: lighter;
+    letter-spacing: 2px;
+    color: yellow;
+}
+
+button{
+    padding: 30px;
+    margin: 90px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: medium;
+    font-weight: lighter;
+    letter-spacing: 2px;
+    cursor: pointer;
+    
+}
+.b1{
+    padding: 30px;
+    margin: 90px;
+    background-color: green;
+    color: yellow;
+    border: none;
+}
+
+.b2{
+    background-color: pink;
+    color: yellow;
+    border: none;
+}
+.b3{
+    background-color: red;
+    color: yellow;
+    border: none;
+}
+.b4{
+    background-color: black;
+    color: yellow;
+    border: none;
+}
+.b5{
+    background-color: transparent;
+    border: none;
+    color: yellow
+}
+
